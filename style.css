@@ -1,0 +1,130 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+@media screen and (min-width: 320px), screen and (max-width: 480px) {
+  body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background-color: #cabcbcb0;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    line-height: 1.5;
+    font-size: 14px;
+  }
+  h1 {
+    width: auto;
+    text-align: center;
+    font-size: 24px;
+    margin: 10px;
+  }
+  p {
+    width: auto;
+    text-align: center;
+    font-size: 14px;
+    margin: 10px;
+  }
+  .keyboard {
+    transform: scale(0.8);
+  }
+  .functions {
+    flex-direction: column;
+  }
+  .functions div {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  .functions div button {
+    width: 100%;
+    text-align: center;
+  }
+  .functions div button {
+    display: block;
+    margin-top: 5px;
+  }
+  .container {
+    padding: 20px;
+    box-sizing: border-box;
+  }
+}
+.functions {
+  background: #2196f3;
+}
+.keyboard {
+  background: #000;
+}
+.functions button {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 28px;
+  margin: 10px 2px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.functions button:hover {
+  background-color: #45a049;
+}
+.number button:hover {
+  background-color: #0b7dda;
+}
+.number button {
+  background-color: #2196f3;
+  color: white;
+  padding: 10px 20px;
+  margin: 10px 4px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.row button {
+  background: #f44336;
+  color: white;
+  padding: 13px 28px;
+  margin: 10px 2px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.row1 button {
+  background: #f44336;
+  color: white;
+  padding: 13px 28px;
+  margin: 10px 2px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.row2 button {
+  background: #f44336;
+  color: white;
+  padding: 13px 28px;
+  margin: 10px 2px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.row3 button {
+  background-color: #f44336;
+  color: white;
+  padding: 12px 20px;
+  margin: 10px 4px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.button1 {
+  width: 150px;
+}
+.key1 {
+  width: 200px;
+}
+.row button:hover,
+.row1 button:hover,
+.row2 button:hover,
+.row3 button:hover {
+  background-color: #d32f2f;
+}
